@@ -1,10 +1,9 @@
 {
   "adsEnabled": true,
   "appOpen": true,
-  "interstitial": true,
-  "rewarded": true,
+  "interstitial": false,
+  "rewarded": false,
   "banner": false,
-  "interstitialInterval": 7,
-  "ratingpopup": 20,
+  "interstitialInterval": 700,
   "Link" : "https://apps.apple.com/ma/app/17-0-football-draft-game/id6818844831"
 }
