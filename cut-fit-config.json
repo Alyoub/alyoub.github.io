@@ -1,8 +1,8 @@
 {
   "adsEnabled": true,
   "appOpen": true,
-  "interstitial": true,
+  "interstitial": false,
   "rewarded": true,
-  "interstitialInterval": 10,
+  "interstitialInterval": 100,
   "Link" : "https://apps.apple.com"
 }
