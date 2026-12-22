@@ -3,6 +3,6 @@
   "appOpen": true,
   "interstitial": true,
   "rewarded": true,
-  "interstitialInterval": 500,
+  "interstitialInterval": 5,
   "Link" : "https://apps.apple.com"
 }
