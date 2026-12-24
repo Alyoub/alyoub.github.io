@@ -3,6 +3,6 @@
   "appOpen": true,
   "interstitial": true,
   "rewarded": true,
-  "interstitialInterval": 5,
+  "interstitialInterval": 50,
   "Link" : "https://apps.apple.com/ma/app/cut-fit-living-block-puzzle/id6849656493"
 }
